@@ -140,5 +140,3 @@ No license specified yet. Add a license of your choice (e.g., MIT) if you plan t
 ## Acknowledgements
 
 - Data by Open Library (`openlibrary.org`)
-
-
